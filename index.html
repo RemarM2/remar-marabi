@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MyPortfolio.</div>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content">
+        <h3>Hello, I'm</h3>
+        <h1>Remar Marabi
+        </h1>
+        <h3>Frontend Developer</h3>
+
+        <p>
+            Welcome to my personal portfolio!
+            I am passionate about creating modern,
+            responsive and user-friendly websites
+            using HTML, CSS and JavaScript.
+        </p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+    </div>
+
+    <img
+      src="kagami.webp"
+      class="profile"
+      alt="Profile photo">
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        I am a passionate web developer who loves
+        designing and building websites. I enjoy
+        learning new technologies and developing
+        creative solutions to real-world problems.
+        My goal is to create websites that look
+        beautiful and work perfectly on all devices.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">UI/UX Design</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <img src="https://placehold.co/600x300/1e293b/38bdf8?text=Project+1"
+                 alt="E-commerce project">
+
+            <div class="project-info">
+                <h3>E-Commerce Website</h3>
+                <p>An online shopping website
+                with a modern design.</p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://placehold.co/600x300/1e293b/38bdf8?text=Project+2"
+                 alt="Portfolio project">
+
+            <div class="project-info">
+                <h3>Portfolio Website</h3>
+                <p>A responsive personal portfolio
+                website.</p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://placehold.co/600x300/1e293b/38bdf8?text=Project+3"
+                 alt="Calculator project">
+
+            <div class="project-info">
+                <h3>Calculator App</h3>
+                <p>A simple calculator built
+                using JavaScript.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+               placeholder="Your Name" required>
+
+        <input type="email" id="email"
+               placeholder="Your Email" required>
+
+        <textarea id="message"
+                  placeholder="Your Message"
+                  required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My Portfolio | All Rights Reserved.</p>
+</footer>
+
+<script  src="javascript.js">
+
+
+</script>
+
+</body>
+</html>
